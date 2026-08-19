@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F00000000000000000000201 /* GeminiKeyboardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000101 /* GeminiKeyboardApp.swift */; };
+		F00000000000000000000202 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000102 /* SettingsView.swift */; };
+		F00000000000000000000203 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000103 /* KeyboardViewController.swift */; };
+		F00000000000000000000204 /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000104 /* KeyboardView.swift */; };
+		F00000000000000000000205 /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000105 /* GeminiService.swift */; };
+		F00000000000000000000305 /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000105 /* GeminiService.swift */; };
+		F00000000000000000000206 /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000106 /* PromptBuilder.swift */; };
+		F00000000000000000000306 /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000106 /* PromptBuilder.swift */; };
+		F00000000000000000000207 /* AppGroupManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000107 /* AppGroupManager.swift */; };
+		F00000000000000000000307 /* AppGroupManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000107 /* AppGroupManager.swift */; };
+		F00000000000000000000210 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000110 /* Assets.xcassets */; };
+		F00000000000000000000213 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000113 /* Assets.xcassets */; };
+		F00000000000000000000401 /* GeminiKeyboardExtension.appex in CopyFiles */ = {isa = PBXBuildFile; fileRef = F0000000000000000000021 /* GeminiKeyboardExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F00000000000000000000501 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F00000000000000000000002;
+			remoteInfo = GeminiKeyboardExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F00000000000000000000400 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F00000000000000000000401 /* GeminiKeyboardExtension.appex in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F0000000000000000000020 /* GeminiKeyboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeminiKeyboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0000000000000000000021 /* GeminiKeyboardExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GeminiKeyboardExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		
+		F00000000000000000000101 /* GeminiKeyboardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiKeyboardApp.swift; sourceTree = "<group>"; };
+		F00000000000000000000102 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F00000000000000000000103 /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		F00000000000000000000104 /* KeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
+		F00000000000000000000105 /* GeminiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiService.swift; sourceTree = "<group>"; };
+		F00000000000000000000106 /* PromptBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptBuilder.swift; sourceTree = "<group>"; };
+		F00000000000000000000107 /* AppGroupManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroupManager.swift; sourceTree = "<group>"; };
+		
+		F00000000000000000000108 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F00000000000000000000109 /* GeminiKeyboard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GeminiKeyboard.entitlements; sourceTree = "<group>"; };
+		F00000000000000000000110 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		
+		F00000000000000000000111 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F00000000000000000000112 /* GeminiKeyboardExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GeminiKeyboardExtension.entitlements; sourceTree = "<group>"; };
+		F00000000000000000000113 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F00000000000000000000701 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000702 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F00000000000000000000003 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000012 /* Shared */,
+				F00000000000000000000010 /* GeminiKeyboard */,
+				F00000000000000000000011 /* GeminiKeyboardExtension */,
+				F00000000000000000000013 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F00000000000000000000010 /* GeminiKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000101 /* GeminiKeyboardApp.swift */,
+				F00000000000000000000014 /* Views */,
+				F00000000000000000000110 /* Assets.xcassets */,
+				F00000000000000000000109 /* GeminiKeyboard.entitlements */,
+				F00000000000000000000108 /* Info.plist */,
+			);
+			path = GeminiKeyboard;
+			sourceTree = "<group>";
+		};
+		F00000000000000000000014 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000102 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F00000000000000000000011 /* GeminiKeyboardExtension */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000103 /* KeyboardViewController.swift */,
+				F00000000000000000000104 /* KeyboardView.swift */,
+				F00000000000000000000113 /* Assets.xcassets */,
+				F00000000000000000000112 /* GeminiKeyboardExtension.entitlements */,
+				F00000000000000000000111 /* Info.plist */,
+			);
+			path = GeminiKeyboardExtension;
+			sourceTree = "<group>";
+		};
+		F00000000000000000000012 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000105 /* GeminiService.swift */,
+				F00000000000000000000106 /* PromptBuilder.swift */,
+				F00000000000000000000107 /* AppGroupManager.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F00000000000000000000013 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000020 /* GeminiKeyboard.app */,
+				F00000000000000000000021 /* GeminiKeyboardExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F00000000000000000000001 /* GeminiKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F00000000000000000000801 /* Build configuration list for PBXNativeTarget "GeminiKeyboard" */;
+			buildPhases = (
+				F00000000000000000000901 /* Sources */,
+				F00000000000000000000701 /* Frameworks */,
+				F00000000000000000000211 /* Resources */,
+				F00000000000000000000400 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F00000000000000000000601 /* PBXTargetDependency */,
+			);
+			name = GeminiKeyboard;
+			productName = GeminiKeyboard;
+			productReference = F00000000000000000000020 /* GeminiKeyboard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F00000000000000000000002 /* GeminiKeyboardExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F00000000000000000000802 /* Build configuration list for PBXNativeTarget "GeminiKeyboardExtension" */;
+			buildPhases = (
+				F00000000000000000000902 /* Sources */,
+				F00000000000000000000702 /* Frameworks */,
+				F00000000000000000000212 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GeminiKeyboardExtension;
+			productName = GeminiKeyboardExtension;
+			productReference = F00000000000000000000021 /* GeminiKeyboardExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F00000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					F00000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					F00000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F00000000000000000000800 /* Build configuration list for PBXProject "GeminiKeyboard" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F00000000000000000000003 /* Root */;
+			productRefGroup = F00000000000000000000013 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F00000000000000000000001 /* GeminiKeyboard */,
+				F00000000000000000000002 /* GeminiKeyboardExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F00000000000000000000211 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F00000000000000000000210 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000212 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F00000000000000000000213 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F00000000000000000000901 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F00000000000000000000201 /* GeminiKeyboardApp.swift in Sources */,
+				F00000000000000000000202 /* SettingsView.swift in Sources */,
+				F00000000000000000000205 /* GeminiService.swift in Sources */,
+				F00000000000000000000206 /* PromptBuilder.swift in Sources */,
+				F00000000000000000000207 /* AppGroupManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F00000000000000000000203 /* KeyboardViewController.swift in Sources */,
+				F00000000000000000000204 /* KeyboardView.swift in Sources */,
+				F00000000000000000000305 /* GeminiService.swift in Sources */,
+				F00000000000000000000306 /* PromptBuilder.swift in Sources */,
+				F00000000000000000000307 /* AppGroupManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F00000000000000000000601 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F00000000000000000000002 /* GeminiKeyboardExtension */;
+			targetProxy = F00000000000000000000501 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F00000000000000000000811 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F00000000000000000000812 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F00000000000000000000813 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GeminiKeyboard/GeminiKeyboard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GeminiKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucky.GeminiKeyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F00000000000000000000814 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GeminiKeyboard/GeminiKeyboard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GeminiKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucky.GeminiKeyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F00000000000000000000815 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = GeminiKeyboardExtension/GeminiKeyboardExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GeminiKeyboardExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucky.GeminiKeyboard.GeminiKeyboardExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F00000000000000000000816 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = GeminiKeyboardExtension/GeminiKeyboardExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GeminiKeyboardExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucky.GeminiKeyboard.GeminiKeyboardExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F00000000000000000000800 /* Build configuration list for PBXProject "GeminiKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000811 /* Debug */,
+				F00000000000000000000812 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F00000000000000000000801 /* Build configuration list for PBXNativeTarget "GeminiKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000813 /* Debug */,
+				F00000000000000000000814 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F00000000000000000000802 /* Build configuration list for PBXNativeTarget "GeminiKeyboardExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000815 /* Debug */,
+				F00000000000000000000816 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F00000000000000000000000 /* Project object */;
+}
